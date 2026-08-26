@@ -1,0 +1,5 @@
+deployment:
+  replicas: 3
+  image: nginx:stable-perl
+service:
+  targetPort: 80

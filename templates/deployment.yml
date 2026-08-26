@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx               
+  labels:
+    purpose: deployment-demon
+    project: ecom
+    app: nginx
+spec:
+  replicas: {{ .Values.deployment.replicas }}
+  selector:
+    matchLabels:
+      purpose: deployment-demon
+      project: ecom
+      app: nginx
+  template:
+    metadata:            
+      labels:
+        purpose: deployment-demon
+        project: ecom
+        app: nginx
+    spec:               
+      containers:             
+        - name: nginx
+          image: {{ .Values.deployment.image }}
