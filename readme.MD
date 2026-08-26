@@ -48,6 +48,10 @@ helm version
 The Chart File Structure
 A chart is organized as a collection of files inside of a directory. The directory name is the name of the chart (without versioning information). Thus, a chart describing WordPress would be stored in a wordpress/ directory.
 
+
+
+
+
 Inside of this directory, Helm will expect a structure that matches this:
 
 wordpress/
